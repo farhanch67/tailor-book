@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tailor Book – Privacy Policy</title>
-<meta name="description" content="Tailor Book privacy policy: everything stays on your phone, encrypted. No account, no ads, no analytics, no tracking. Sharing only through apps you choose.">
+<meta name="description" content="Tailor Book privacy policy: what you enter stays on your phone, encrypted. No account, no ads, no analytics, no tracking.">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <style>
   :root { --navy: #14247A; --gold: #B7862B; --ink: #121528; --muted: #5B6275; --bg: #F6F7FB; }
@@ -33,7 +33,7 @@
 </div></header>
 <main>
 <div class="meta">
-<p><strong>Effective date:</strong> 21 December 2026<br>
+<p><strong>Effective date:</strong> 25 December 2026<br>
 <strong>App:</strong> Tailor Book (Android), package <code>com.codegeektechnologies.tailor_book</code>, published on Google Play by Digital Guru Apps. This policy covers the redesigned app released as version 2.0.0 and later.<br>
 <strong>Developer:</strong> Digital Guru Apps<br>
 <strong>Contact:</strong> <strong>farhanaslam910@gmail.com</strong></p>
@@ -41,7 +41,7 @@
 </div>
 <h2>1. Summary</h2>
 <p>Tailor Book is a shop book for tailors. <strong>Everything you enter stays on your phone.</strong> The app has no account system, no server of its own, no advertising, no analytics, no crash reporting and no third-party tracking. We, the developer, never receive your shop's or your customers' names, phone numbers, addresses, measurements, orders or payments.</p>
-<p>Information leaves your phone only when <strong>you</strong> choose to share it, through an app <strong>you</strong> pick (for example WhatsApp).</p>
+<p>Information leaves your phone only when <strong>you</strong> choose to share it, through an app <strong>you</strong> pick (for example WhatsApp), with one optional exception: if you used the old Tailor Book (version 1.x) and choose to bring your records back, the phone number you type is sent to the old app's database to find them (section 5).</p>
 <h2>2. Information the app stores on your device</h2>
 <p>You type the following into the app. It is stored only in a database on your device:</p>
 <ul>
@@ -53,6 +53,7 @@
 <li>App settings.</li>
 </ul>
 <p>The database is <strong>encrypted at rest</strong> (SQLCipher, AES-256). Its key is created on your device and kept in the Android Keystore. The app works fully offline; no internet connection is needed to use any of these features.</p>
+<p>You can also set an <strong>app password</strong>. Only a scrambled form of it (a salted hash) is kept, in your phone's secure storage. It is never sent anywhere, and we cannot see or reset it. A forgotten password is reset with your phone's own screen lock.</p>
 <h2>3. Microphone and voice measuring</h2>
 <p>Tailor Book asks for the microphone permission (<code>RECORD_AUDIO</code>) only when you tap the microphone button to speak measurements.</p>
 <ul>
@@ -72,29 +73,32 @@
 </ul>
 <p>Whatever app you share with handles the information under its own privacy policy.</p>
 <h2>5. Information we collect</h2>
-<p><strong>None.</strong> This version of Tailor Book has:</p>
+<p><strong>Your phone number, and only if you bring back old records.</strong> Tailor Book 1.x saved customers in an online database (Google Firebase, run by Google) under the shop's phone number. If you choose "Bring them back", the app sends the number you typed to that database over an encrypted connection and copies your old customers and measurements to your phone. The name you type is compared on your phone and is not sent. Google also sees your internet address, as with any connection. We do not use the number for anything else, and nothing you enter in the new app is uploaded. If you never use this option, nothing is sent.</p>
+<p>Tailor Book has:</p>
 <ul>
 <li><strong>No ads</strong> and no advertising ID.</li>
 <li><strong>No analytics</strong> or usage tracking.</li>
 <li><strong>No crash reporting.</strong> If a future version adds crash reporting, this policy and the Google Play Data safety section will be updated first, and crash reports will not contain customer data.</li>
 <li><strong>No account or sign-in.</strong></li>
 </ul>
-<p>The app's <code>INTERNET</code> permission is used only to open links you tap (WhatsApp, maps, this policy). The app does not contact any server of ours, because we do not have one.</p>
+<p>The app's <code>INTERNET</code> permission is used only to open links you tap (WhatsApp, maps, this policy) and to bring back old records when you ask for it.</p>
 <h2>6. Languages</h2>
 <p>Tailor Book is available in 40 languages. The language you pick is a setting on your device; it is not sent anywhere. Voice measuring currently understands English, Arabic, Urdu, Hindi and Bengali.</p>
 <h2>7. Children</h2>
 <p>Tailor Book is a business tool for adults who run tailoring shops. It is not directed at children, and we do not knowingly collect information from anyone, including children.</p>
 <h2>8. Keeping and deleting your information</h2>
-<p>Information stays on your device until you delete it in the app or uninstall the app. <strong>Uninstalling Tailor Book deletes its database.</strong> There is nothing to delete on our side, because we hold nothing. Copies you shared or exported (for example a WhatsApp message or a CSV file) are kept by the app or place you sent them to, and you delete them there.</p>
-<p><strong>Earlier versions.</strong> Version 2.0.0 replaced the earlier Tailor Book app (1.x) with a completely new one. Version 1.x showed Google Mobile Ads; Google's ad service could collect device identifiers and usage data under Google's own privacy policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). Version 2.0.0 contains no ads and no ad or analytics SDKs. Records saved by version 1.x are not imported into version 2.0.0.</p>
+<p>Information stays on your device until you delete it in the app or uninstall the app. <strong>Uninstalling Tailor Book deletes its database.</strong> For records made in version 2.0.0 or later there is nothing to delete on our side, because we hold nothing. Copies you shared or exported (for example a WhatsApp message or a CSV file) are kept by the app or place you sent them to, and you delete them there.</p>
+<p><strong>Earlier versions.</strong> Version 2.0.0 replaced the earlier Tailor Book app (1.x) with a completely new one. Version 1.x showed Google Mobile Ads; Google's ad service could collect device identifiers and usage data under Google's own privacy policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). Version 2.0.0 contains no ads and no ad or analytics SDKs.</p>
+<p><strong>Records saved by version 1.x</strong> (your name, phone number, and your customers' names, phone numbers, addresses and measurements) are still in the old online database so that you can bring them back. Version 1.x had no password, so these old records are less well protected than what you keep in the new app. We recommend bringing yours back and then asking us to delete the old copy. To have yours deleted, write to <strong>farhanaslam910@gmail.com</strong> from any address, with the phone number you used. We will close the old database after giving tailors time to move.</p>
 <h2>9. Security</h2>
 <ul>
 <li>Encrypted database on your device (SQLCipher, AES-256), key in the Android Keystore.</li>
-<li>No transmission of your information by the app itself.</li>
+<li>An optional app password.</li>
+<li>No transmission of what you enter in the app. The only thing the app sends by itself is the phone number for bringing back old records, encrypted in transit.</li>
 <li>Sharing happens only through apps you choose.</li>
 </ul>
 <h2>10. Your rights</h2>
-<p>Because we do not collect your information, there is nothing for us to access, correct or delete. You exercise those rights directly in the app (edit or delete records, export to CSV, uninstall). People in the EU/UK (GDPR), Saudi Arabia (PDPL), Pakistan, India (DPDP Act), Bangladesh and elsewhere keep the rights their local laws give them. Questions: <strong>farhanaslam910@gmail.com</strong>.</p>
+<p>For what you enter in the new app there is nothing for us to access, correct or delete: you exercise those rights directly in the app (edit or delete records, export to CSV, uninstall). For records from version 1.x, write to us as described in section 8. People in the EU/UK (GDPR), Saudi Arabia (PDPL), Pakistan, India (DPDP Act), Bangladesh and elsewhere keep the rights their local laws give them. Questions: <strong>farhanaslam910@gmail.com</strong>.</p>
 <h2>11. Changes</h2>
 <p>We will publish any change on this page and update the effective date. Material changes (for example adding crash reporting, cloud backup or sync) will be announced in the app's release notes and reflected in the Google Play Data safety section before they ship.</p>
 </main>
